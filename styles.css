@@ -2,11 +2,25 @@ body {
     font-family: Arial, sans-serif;
 }
 .hero-section {
-    background: url("https://d2e2kzqsubdacz.cloudfront.net/23/159334/2.jpg")
-        no-repeat center center/cover;
+    background: url("https://d2e2kzqsubdacz.cloudfront.net/23/159334/2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #343a40;
     color: white;
     padding: 100px 0;
     text-align: center;
+    position: relative;
+}
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(52, 58, 64, 0.6);
+    z-index: 1;
 }
 .section-padding {
     padding: 80px 0;
