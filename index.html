@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Diamond Tech - Luxury Tech Accessories</title>
+        <link rel="stylesheet" href="styles.css" />
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+            crossorigin="anonymous"
+        />
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+            integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        />
+    </head>
+    <body>
+        <nav
+            class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top py-3"
+        >
+            <div class="container">
+                <a class="navbar-brand" href="#home">Diamond Tech</a>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div
+                    class="collapse navbar-collapse justify-content-end"
+                    id="navbarNav"
+                >
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a
+                                class="nav-link active"
+                                aria-current="page"
+                                href="#home"
+                                >Home</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#products"
+                                >Our Products</a
+                            >
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- includes an image from https://d2e2kzqsubdacz.cloudfront.net/23/159334/2.jpg -->
+        <section id="home" class="hero-section d-flex align-items-center">
+            <div class="container">
+                <h1 class="display-3 fw-bold mb-4">
+                    Elevate Your Tech. Embrace Luxury.
+                </h1>
+                <p class="lead mb-5">
+                    Discover premium tech accessories crafted for the discerning
+                    individual.
+                </p>
+                <a
+                    href="#products"
+                    class="btn btn-light btn-lg rounded-pill px-4"
+                    >Explore Our Collection
+                    <i class="fas fa-arrow-right ms-2"></i
+                ></a>
+            </div>
+        </section>
+
+        <section id="about" class="section-padding bg-light">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <!-- image from adobe stock -->
+                        <img
+                            src="https://t3.ftcdn.net/jpg/04/84/87/34/360_F_484873483_hg1ofIdXbMha5lKEDG3hJBrwKh1oikTq.jpg"
+                            class="img-fluid rounded shadow-sm"
+                            alt="About Diamond Tech"
+                        />
+                    </div>
+                    <div class="col-md-6">
+                        <h2 class="display-5 mb-4">About Diamond Tech</h2>
+                        <p class="lead">
+                            At Diamond Tech, we believe that technology should
+                            not only be functional but also a statement of style
+                            and sophistication. We curate a selection of the
+                            finest luxury tech accessories, designed to
+                            seamlessly integrate into your high-end lifestyle.
+                        </p>
+                        <p>
+                            From exquisitely crafted phone cases and premium
+                            watch bands to elegant charging solutions and audio
+                            accessories, every item in our collection is chosen
+                            for its superior quality, innovative design, and
+                            refined aesthetic. Elevate your everyday tech
+                            experience with Diamond Tech.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="section-padding">
+            <div class="container">
+                <h2 class="display-5 text-center mb-5">
+                    Our Exquisite Products
+                </h2>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <!-- case -->
+                    <div class="col">
+                        <div class="product-card">
+                            <!-- image from amazon -->
+                            <img
+                                src="https://m.media-amazon.com/images/I/71amPCnkyCL._UF1000,1000_QL80_.jpg"
+                                class="img-fluid"
+                                alt="Luxury Leather Phone Case"
+                            />
+                            <h4 class="mb-2">Luxury Leather Phone Case</h4>
+                            <p class="text-muted">
+                                Handcrafted from premium leather, exquisite
+                                protection.
+                            </p>
+                            <p class="fw-bold fs-5 text-dark">R999.99</p>
+                            <button
+                                class="btn btn-dark btn-sm rounded-pill px-3"
+                            >
+                                View Details <i class="fas fa-gem ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- band -->
+                    <div class="col">
+                        <div class="product-card">
+                            <!-- image from takealot -->
+                            <img
+                                src="https://media.takealot.com/covers_images/b161a55a19fe46a39135f83fd454a252/s-pdpxl.file"
+                                class="img-fluid"
+                                alt="Premium Smartwatch Band"
+                            />
+                            <h4 class="mb-2">Elegant Smartwatch Band</h4>
+                            <p class="text-muted">
+                                Elevate your wristwear with our sophisticated
+                                bands.
+                            </p>
+                            <p class="fw-bold fs-5 text-dark">R1,299.99</p>
+                            <button
+                                class="btn btn-dark btn-sm rounded-pill px-3"
+                            >
+                                View Details <i class="fas fa-gem ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="product-card">
+                            <!-- image from competition.adesignaward.com -->
+                            <img
+                                src="https://competition.adesignaward.com/designs/9ceb9af8e6cfa55cacffe06dbe216a83cdcf8a96-thumb-big.jpg"
+                                class="img-fluid"
+                                alt="Designer Wireless Charger"
+                            />
+                            <h4 class="mb-2">Designer Wireless Charger</h4>
+                            <p class="text-muted">
+                                Fast, efficient, and beautifully designed
+                                charging.
+                            </p>
+                            <p class="fw-bold fs-5 text-dark">R789.99</p>
+                            <button
+                                class="btn btn-dark btn-sm rounded-pill px-3"
+                            >
+                                View Details <i class="fas fa-gem ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-padding bg-light">
+            <div class="container">
+                <h2 class="display-5 text-center mb-5">Contact Us</h2>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <p class="text-center lead mb-4">
+                            Have a question or need assistance? Reach out to us!
+                        </p>
+                        <form>
+                            <div class="mb-3">
+                                <label for="name" class="form-label"
+                                    >Name</label
+                                >
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="name"
+                                    placeholder="Your Name"
+                                    required
+                                />
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label"
+                                    >Email address</label
+                                >
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="email"
+                                    placeholder="name@example.com"
+                                    required
+                                />
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label"
+                                    >Message</label
+                                >
+                                <textarea
+                                    class="form-control"
+                                    id="message"
+                                    rows="5"
+                                    placeholder="Your message here..."
+                                    required
+                                ></textarea>
+                            </div>
+                            <div class="d-grid gap-2">
+                                <button
+                                    type="submit"
+                                    class="btn btn-dark btn-lg rounded-pill"
+                                >
+                                    Send Message
+                                    <i class="fas fa-envelope ms-2"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-dark text-white text-center py-4">
+            <div class="container">
+                <p class="mb-2">
+                    &copy; 2024 Diamond Tech. All rights reserved.
+                </p>
+                <p class="mb-0">Designed by Guy</p>
+            </div>
+        </footer>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
